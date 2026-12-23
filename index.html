@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veltrix Hub — Официальный сайт</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body {
+      background: #141622;
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: #1e2133;
+      border: 1px solid #2e3352;
+      border-radius: 16px;
+      padding: 40px 32px;
+      max-width: 520px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .logo {
+      font-size: 48px;
+      font-weight: 900;
+      color: #ff4fa3;
+      letter-spacing: 2px;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 28px;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+    .beta-tag {
+      display: inline-block;
+      background: rgba(255, 79, 163, 0.16);
+      color: #ff8bc2;
+      border: 1px solid rgba(255, 79, 163, 0.45);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .dev-row {
+      margin-bottom: 24px;
+    }
+    .dev {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #272b45;
+      color: #d6c8ff;
+      padding: 7px 15px;
+      border-radius: 20px;
+      font-size: 14px;
+      border: 1px solid #474f7d;
+    }
+    .dev strong {
+      color: #ffffff;
+      font-weight: 700;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+    .desc {
+      color: #c5c9e0;
+      font-size: 15px;
+      line-height: 1.5;
+      margin-bottom: 28px;
+    }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(90deg, #7c4dff, #ff4fa3);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 17px;
+      padding: 14px 36px;
+      border-radius: 10px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); opacity: 0.92; }
+    .info {
+      margin-top: 22px;
+      font-size: 13px;
+      color: #8f95b5;
+      line-height: 1.6;
+    }
+    footer {
+      margin-top: 24px;
+      font-size: 13px;
+      color: #6b7191;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="logo">V</div>
+    <h1>VELTRIX HUB 2.0</h1>
+    <div class="beta-tag">Бета-тест 0.01</div>
+
+    <div class="dev-row">
+      <div class="dev" title="Официальный разработчик">
+        Разработчик: <strong>Slava_Sanya</strong>
+        <span class="badge" aria-label="Галочка разработчика">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+            <circle cx="12" cy="12" r="10" fill="#7c4dff"/>
+            <path d="M8 12.5l2.7 2.7L16.5 9.5" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </div>
+    </div>
+
+    <p class="desc">
+      Игровой лаунчер с удобной библиотекой, профилем, списком друзей и достижениями.
+    </p>
+
+    <!-- Сюда вставишь прямую ссылку на скачивание из GitHub Releases -->
+    <a class="btn" href="ССЫЛКА_НА_ФАЙЛ.exe" download>
+      Скачать для Windows
+    </a>
+
+    <div class="info">
+      Версия: Бета-тест 0.01 • Платформа: Windows 10/11 (x64)<br>
+      При первом запуске Windows SmartScreen может показать предупреждение — нажми «Подробнее» → «Выполнить в любом случае».
+    </div>
+  </div>
+
+  <footer>© 2026 Veltrix Hub • Бета-тест 0.01 • Created by Slava_Sanya</footer>
+
+</body>
+</html>17:46 23.12.2026
